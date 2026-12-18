@@ -155,21 +155,6 @@ graph TB
 
 ---
 
-## Screenshots
-
-![Dashboard (English)](docs/screenshots/dashboard-en.png)
-*Dashboard with inventory overview and real-time metrics (English view)*
-
-![Dashboard (Arabic)](docs/screenshots/dashboard-ar.png)
-*Dashboard with RTL layout and Arabic translations*
-
-![Products Management](docs/screenshots/products.png)
-*Products CRUD with SKU validation and category assignment*
-
-![Stock Movements](docs/screenshots/movements.png)
-*Atomic stock movement recording with transaction support*
-
----
 
 ## Getting Started
 
