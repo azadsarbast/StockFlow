@@ -1,0 +1,118 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- App Title & Subtitle -->
+    <sys:String x:Key="AppTitle">StockFlow</sys:String>
+    <sys:String x:Key="AppSubtitle">Inventory Management</sys:String>
+    <sys:String x:Key="AppDescription">Inventory Management System</sys:String>
+    <sys:String x:Key="AppVersion">v1.0 • SQL Server Connected</sys:String>
+
+    <!-- Sidebar Navigation -->
+    <sys:String x:Key="Nav.Dashboard">Dashboard</sys:String>
+    <sys:String x:Key="Nav.Products">Products</sys:String>
+    <sys:String x:Key="Nav.Categories">Categories</sys:String>
+    <sys:String x:Key="Nav.Suppliers">Suppliers</sys:String>
+    <sys:String x:Key="Nav.StockMovements">Stock Movements</sys:String>
+    <sys:String x:Key="Nav.Reports">Reports</sys:String>
+    <sys:String x:Key="Nav.ToggleLanguage">العربية / English</sys:String>
+
+    <!-- Page Titles & Descriptions -->
+    <sys:String x:Key="Page.Dashboard.Title">Dashboard</sys:String>
+    <sys:String x:Key="Page.Dashboard.Description">Overview of your inventory status and recent activities.</sys:String>
+    <sys:String x:Key="Page.Products.Title">Products</sys:String>
+    <sys:String x:Key="Page.Products.Description">Manage products, SKUs, barcodes, pricing, and reorder levels.</sys:String>
+    <sys:String x:Key="Page.Categories.Title">Categories</sys:String>
+    <sys:String x:Key="Page.Categories.Description">Organize parent categories and subcategories.</sys:String>
+    <sys:String x:Key="Page.Suppliers.Title">Suppliers</sys:String>
+    <sys:String x:Key="Page.Suppliers.Description">Manage supplier details and contacts.</sys:String>
+    <sys:String x:Key="Page.StockMovements.Title">Stock Movements</sys:String>
+    <sys:String x:Key="Page.StockMovements.Description">Record purchases, sales, returns, and view movement history.</sys:String>
+    <sys:String x:Key="Page.Reports.Title">Reports</sys:String>
+    <sys:String x:Key="Page.Reports.Description">Generate stock level, low-stock, and movement reports.</sys:String>
+
+    <!-- Dashboard Cards & Sections -->
+    <sys:String x:Key="Dashboard.TotalProducts">Total Products</sys:String>
+    <sys:String x:Key="Dashboard.Categories">Categories</sys:String>
+    <sys:String x:Key="Dashboard.Suppliers">Suppliers</sys:String>
+    <sys:String x:Key="Dashboard.LowStockAlerts">Low Stock Alerts</sys:String>
+    <sys:String x:Key="Dashboard.LowStockProducts">Low Stock Products</sys:String>
+    <sys:String x:Key="Dashboard.RecentStockMovements">Recent Stock Movements</sys:String>
+
+    <!-- Dashboard Table Headers -->
+    <sys:String x:Key="Table.SKU">SKU</sys:String>
+    <sys:String x:Key="Table.Product">Product</sys:String>
+    <sys:String x:Key="Table.Name">Name</sys:String>
+    <sys:String x:Key="Table.Category">Category</sys:String>
+    <sys:String x:Key="Table.Contact">Contact</sys:String>
+    <sys:String x:Key="Table.Phone">Phone</sys:String>
+    <sys:String x:Key="Table.Email">Email</sys:String>
+    <sys:String x:Key="Table.Stock">Stock</sys:String>
+    <sys:String x:Key="Table.Reorder">Reorder</sys:String>
+    <sys:String x:Key="Table.Cost">Cost</sys:String>
+    <sys:String x:Key="Table.Price">Price</sys:String>
+    <sys:String x:Key="Table.Status">Status</sys:String>
+    <sys:String x:Key="Table.Date">Date</sys:String>
+    <sys:String x:Key="Table.Type">Type</sys:String>
+    <sys:String x:Key="Table.Qty">Qty</sys:String>
+    <sys:String x:Key="Table.Balance">Balance</sys:String>
+    <sys:String x:Key="Table.Ref">Ref #</sys:String>
+    <sys:String x:Key="Table.ParentCategory">Parent Category</sys:String>
+    <sys:String x:Key="Table.Description">Description</sys:String>
+
+    <!-- Products View -->
+    <sys:String x:Key="Products.Details">Product Details</sys:String>
+    <sys:String x:Key="Products.SKU">SKU *</sys:String>
+    <sys:String x:Key="Products.Barcode">Barcode (Optional)</sys:String>
+    <sys:String x:Key="Products.Name">Product Name *</sys:String>
+    <sys:String x:Key="Products.Category">Category *</sys:String>
+    <sys:String x:Key="Products.Unit">Unit of Measure *</sys:String>
+    <sys:String x:Key="Products.Supplier">Supplier</sys:String>
+    <sys:String x:Key="Products.CostPrice">Cost Price</sys:String>
+    <sys:String x:Key="Products.SellingPrice">Selling Price</sys:String>
+    <sys:String x:Key="Products.ReorderLevel">Reorder Level</sys:String>
+
+    <!-- Categories View -->
+    <sys:String x:Key="Categories.Details">Category Details</sys:String>
+    <sys:String x:Key="Categories.Name">Name *</sys:String>
+    <sys:String x:Key="Categories.ParentCategory">Parent Category (Optional)</sys:String>
+    <sys:String x:Key="Categories.Description">Description</sys:String>
+
+    <!-- Suppliers View -->
+    <sys:String x:Key="Suppliers.Details">Supplier Details</sys:String>
+    <sys:String x:Key="Suppliers.Name">Supplier Name *</sys:String>
+    <sys:String x:Key="Suppliers.ContactPerson">Contact Person</sys:String>
+    <sys:String x:Key="Suppliers.Phone">Phone</sys:String>
+    <sys:String x:Key="Suppliers.Email">Email</sys:String>
+    <sys:String x:Key="Suppliers.Address">Address</sys:String>
+
+    <!-- Stock Movements View -->
+    <sys:String x:Key="StockMovements.RecordTitle">Record Stock Movement</sys:String>
+    <sys:String x:Key="StockMovements.Product">Product *</sys:String>
+    <sys:String x:Key="StockMovements.Type">Movement Type *</sys:String>
+    <sys:String x:Key="StockMovements.Quantity">Quantity * (Negative allowed only for Adjustment)</sys:String>
+    <sys:String x:Key="StockMovements.UnitCost">Unit Cost (Optional)</sys:String>
+    <sys:String x:Key="StockMovements.Reference">Reference # (Invoice / Doc)</sys:String>
+    <sys:String x:Key="StockMovements.Notes">Notes</sys:String>
+    <sys:String x:Key="StockMovements.History">Movement History (Last 100)</sys:String>
+
+    <!-- Reports View -->
+    <sys:String x:Key="Reports.ActiveProducts">Active Products</sys:String>
+    <sys:String x:Key="Reports.TotalUnits">Total Units</sys:String>
+    <sys:String x:Key="Reports.InventoryCostValue">Inventory Cost Value</sys:String>
+    <sys:String x:Key="Reports.PotentialRetailValue">Potential Retail Value</sys:String>
+    <sys:String x:Key="Reports.StockLevelReport">Current Stock Level Report</sys:String>
+
+    <!-- Common Buttons -->
+    <sys:String x:Key="Button.Save">Save</sys:String>
+    <sys:String x:Key="Button.SaveProduct">Save Product</sys:String>
+    <sys:String x:Key="Button.SaveCategory">Save Category</sys:String>
+    <sys:String x:Key="Button.SaveSupplier">Save Supplier</sys:String>
+    <sys:String x:Key="Button.NewClear">New / Clear</sys:String>
+    <sys:String x:Key="Button.Deactivate">Deactivate</sys:String>
+    <sys:String x:Key="Button.Search">Search</sys:String>
+    <sys:String x:Key="Button.Refresh">Refresh</sys:String>
+    <sys:String x:Key="Button.RefreshReport">Refresh Report</sys:String>
+    <sys:String x:Key="Button.RecordMovement">Record Movement</sys:String>
+
+</ResourceDictionary>

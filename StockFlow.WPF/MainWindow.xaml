@@ -1,0 +1,85 @@
+﻿<Window x:Class="StockFlow.WPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="StockFlow – Inventory Management System"
+        Height="720" Width="1200"
+        MinHeight="600" MinWidth="960"
+        WindowStartupLocation="CenterScreen"
+        WindowState="Maximized"
+        Background="{StaticResource BackgroundBrush}">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="240"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- القائمة الجانبية (Sidebar) -->
+        <Border Grid.Column="0" Background="{StaticResource SidebarBrush}">
+            <DockPanel>
+                <!-- شعار النظام -->
+                <StackPanel DockPanel.Dock="Top" Margin="20,24,20,24">
+                    <TextBlock Text="{DynamicResource AppTitle}"
+                               FontSize="22"
+                               FontWeight="Bold"
+                               Foreground="{StaticResource TextLightBrush}"/>
+                    <TextBlock Text="{DynamicResource AppSubtitle}"
+                               FontSize="12"
+                               Foreground="#94A3B8"
+                               Margin="0,2,0,0"/>
+                </StackPanel>
+
+                <!-- أزرار التنقل -->
+                <StackPanel DockPanel.Dock="Top">
+                    <Button Content="{DynamicResource Nav.Dashboard}" Style="{StaticResource SidebarButtonStyle}"
+                            Command="{Binding NavigateCommand}" CommandParameter="Dashboard"/>
+                    <Button Content="{DynamicResource Nav.Products}" Style="{StaticResource SidebarButtonStyle}"
+                            Command="{Binding NavigateCommand}" CommandParameter="Products"/>
+                    <Button Content="{DynamicResource Nav.Categories}" Style="{StaticResource SidebarButtonStyle}"
+                            Command="{Binding NavigateCommand}" CommandParameter="Categories"/>
+                    <Button Content="{DynamicResource Nav.Suppliers}" Style="{StaticResource SidebarButtonStyle}"
+                            Command="{Binding NavigateCommand}" CommandParameter="Suppliers"/>
+                    <Button Content="{DynamicResource Nav.StockMovements}" Style="{StaticResource SidebarButtonStyle}"
+                            Command="{Binding NavigateCommand}" CommandParameter="Stock Movements"/>
+                    <Button Content="{DynamicResource Nav.Reports}" Style="{StaticResource SidebarButtonStyle}"
+                            Command="{Binding NavigateCommand}" CommandParameter="Reports"/>
+                </StackPanel>
+
+                <!-- Language Toggle & Bottom Info -->
+                <StackPanel DockPanel.Dock="Bottom">
+                    <Button Content="{DynamicResource Nav.ToggleLanguage}" Height="36" Margin="12,0,12,8"
+                            Background="{StaticResource PrimaryBrush}" Foreground="White" FontWeight="SemiBold"
+                            Command="{Binding ToggleLanguageCommand}"/>
+                    <TextBlock Text="{DynamicResource AppVersion}"
+                               FontSize="11"
+                               Foreground="#64748B"
+                               Margin="20,0,20,16"
+                               VerticalAlignment="Bottom"
+                               TextAlignment="Center"/>
+                </StackPanel>
+            </DockPanel>
+        </Border>
+
+        <!-- منطقة المحتوى الرئيسية -->
+        <Grid Grid.Column="1" Margin="28,24">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- ترويسة الصفحة -->
+            <StackPanel Grid.Row="0" Margin="0,0,0,20">
+                <TextBlock Text="{Binding CurrentPageTitle}"
+                           FontSize="26"
+                           FontWeight="SemiBold"
+                           Foreground="{StaticResource TextPrimaryBrush}"/>
+                <TextBlock Text="{Binding CurrentPageDescription}"
+                           FontSize="13"
+                           Foreground="{StaticResource TextSecondaryBrush}"
+                           Margin="0,4,0,0"/>
+            </StackPanel>
+
+            <ContentControl Grid.Row="1" Content="{Binding CurrentViewModel}"/>
+        </Grid>
+    </Grid>
+</Window>

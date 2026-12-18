@@ -1,0 +1,118 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- App Title & Subtitle -->
+    <sys:String x:Key="AppTitle">ستوك فلو</sys:String>
+    <sys:String x:Key="AppSubtitle">إدارة المخزون</sys:String>
+    <sys:String x:Key="AppDescription">نظام إدارة المخزون</sys:String>
+    <sys:String x:Key="AppVersion">v1.0 • SQL Server متصل</sys:String>
+
+    <!-- Sidebar Navigation -->
+    <sys:String x:Key="Nav.Dashboard">لوحة المعلومات</sys:String>
+    <sys:String x:Key="Nav.Products">المنتجات</sys:String>
+    <sys:String x:Key="Nav.Categories">الفئات</sys:String>
+    <sys:String x:Key="Nav.Suppliers">الموردون</sys:String>
+    <sys:String x:Key="Nav.StockMovements">حركات المخزون</sys:String>
+    <sys:String x:Key="Nav.Reports">التقارير</sys:String>
+    <sys:String x:Key="Nav.ToggleLanguage">العربية / English</sys:String>
+
+    <!-- Page Titles & Descriptions -->
+    <sys:String x:Key="Page.Dashboard.Title">لوحة المعلومات</sys:String>
+    <sys:String x:Key="Page.Dashboard.Description">نظرة عامة على حالة المخزون والأنشطة الأخيرة.</sys:String>
+    <sys:String x:Key="Page.Products.Title">المنتجات</sys:String>
+    <sys:String x:Key="Page.Products.Description">إدارة المنتجات والرموز والرموز الشريطية والأسعار ومستويات إعادة الطلب.</sys:String>
+    <sys:String x:Key="Page.Categories.Title">الفئات</sys:String>
+    <sys:String x:Key="Page.Categories.Description">تنظيم الفئات الأب والفئات الفرعية.</sys:String>
+    <sys:String x:Key="Page.Suppliers.Title">الموردون</sys:String>
+    <sys:String x:Key="Page.Suppliers.Description">إدارة بيانات الموردين والجهات الاتصال.</sys:String>
+    <sys:String x:Key="Page.StockMovements.Title">حركات المخزون</sys:String>
+    <sys:String x:Key="Page.StockMovements.Description">تسجيل المشتريات والمبيعات والمرتجعات وعرض سجل الحركات.</sys:String>
+    <sys:String x:Key="Page.Reports.Title">التقارير</sys:String>
+    <sys:String x:Key="Page.Reports.Description">إنشاء تقارير مستوى المخزون والمخزون المنخفض وحركات المخزون.</sys:String>
+
+    <!-- Dashboard Cards & Sections -->
+    <sys:String x:Key="Dashboard.TotalProducts">إجمالي المنتجات</sys:String>
+    <sys:String x:Key="Dashboard.Categories">الفئات</sys:String>
+    <sys:String x:Key="Dashboard.Suppliers">الموردون</sys:String>
+    <sys:String x:Key="Dashboard.LowStockAlerts">تنبيهات المخزون المنخفض</sys:String>
+    <sys:String x:Key="Dashboard.LowStockProducts">منتجات المخزون المنخفض</sys:String>
+    <sys:String x:Key="Dashboard.RecentStockMovements">حركات المخزون الأخيرة</sys:String>
+
+    <!-- Dashboard Table Headers -->
+    <sys:String x:Key="Table.SKU">رمز الصنف</sys:String>
+    <sys:String x:Key="Table.Product">المنتج</sys:String>
+    <sys:String x:Key="Table.Name">الاسم</sys:String>
+    <sys:String x:Key="Table.Category">الفئة</sys:String>
+    <sys:String x:Key="Table.Contact">جهة الاتصال</sys:String>
+    <sys:String x:Key="Table.Phone">الهاتف</sys:String>
+    <sys:String x:Key="Table.Email">البريد الإلكتروني</sys:String>
+    <sys:String x:Key="Table.Stock">المخزون</sys:String>
+    <sys:String x:Key="Table.Reorder">إعادة الطلب</sys:String>
+    <sys:String x:Key="Table.Cost">التكلفة</sys:String>
+    <sys:String x:Key="Table.Price">السعر</sys:String>
+    <sys:String x:Key="Table.Status">الحالة</sys:String>
+    <sys:String x:Key="Table.Date">التاريخ</sys:String>
+    <sys:String x:Key="Table.Type">النوع</sys:String>
+    <sys:String x:Key="Table.Qty">الكمية</sys:String>
+    <sys:String x:Key="Table.Balance">الرصيد</sys:String>
+    <sys:String x:Key="Table.Ref">رقم المرجع</sys:String>
+    <sys:String x:Key="Table.ParentCategory">الفئة الأب</sys:String>
+    <sys:String x:Key="Table.Description">الوصف</sys:String>
+
+    <!-- Products View -->
+    <sys:String x:Key="Products.Details">تفاصيل المنتج</sys:String>
+    <sys:String x:Key="Products.SKU">رمز الصنف *</sys:String>
+    <sys:String x:Key="Products.Barcode">الرمز الشريطي (اختياري)</sys:String>
+    <sys:String x:Key="Products.Name">اسم المنتج *</sys:String>
+    <sys:String x:Key="Products.Category">الفئة *</sys:String>
+    <sys:String x:Key="Products.Unit">وحدة القياس *</sys:String>
+    <sys:String x:Key="Products.Supplier">المورد</sys:String>
+    <sys:String x:Key="Products.CostPrice">سعر التكلفة</sys:String>
+    <sys:String x:Key="Products.SellingPrice">سعر البيع</sys:String>
+    <sys:String x:Key="Products.ReorderLevel">مستوى إعادة الطلب</sys:String>
+
+    <!-- Categories View -->
+    <sys:String x:Key="Categories.Details">تفاصيل الفئة</sys:String>
+    <sys:String x:Key="Categories.Name">الاسم *</sys:String>
+    <sys:String x:Key="Categories.ParentCategory">الفئة الأب (اختياري)</sys:String>
+    <sys:String x:Key="Categories.Description">الوصف</sys:String>
+
+    <!-- Suppliers View -->
+    <sys:String x:Key="Suppliers.Details">تفاصيل المورد</sys:String>
+    <sys:String x:Key="Suppliers.Name">اسم المورد *</sys:String>
+    <sys:String x:Key="Suppliers.ContactPerson">جهة الاتصال</sys:String>
+    <sys:String x:Key="Suppliers.Phone">الهاتف</sys:String>
+    <sys:String x:Key="Suppliers.Email">البريد الإلكتروني</sys:String>
+    <sys:String x:Key="Suppliers.Address">العنوان</sys:String>
+
+    <!-- Stock Movements View -->
+    <sys:String x:Key="StockMovements.RecordTitle">تسجيل حركة مخزون</sys:String>
+    <sys:String x:Key="StockMovements.Product">المنتج *</sys:String>
+    <sys:String x:Key="StockMovements.Type">نوع الحركة *</sys:String>
+    <sys:String x:Key="StockMovements.Quantity">الكمية * (القيم السالبة مسموحة فقط للتعديلات)</sys:String>
+    <sys:String x:Key="StockMovements.UnitCost">سعر الوحدة (اختياري)</sys:String>
+    <sys:String x:Key="StockMovements.Reference">رقم المرجع (الفاتورة / المستند)</sys:String>
+    <sys:String x:Key="StockMovements.Notes">ملاحظات</sys:String>
+    <sys:String x:Key="StockMovements.History">سجل الحركات (آخر 100)</sys:String>
+
+    <!-- Reports View -->
+    <sys:String x:Key="Reports.ActiveProducts">المنتجات النشطة</sys:String>
+    <sys:String x:Key="Reports.TotalUnits">إجمالي الوحدات</sys:String>
+    <sys:String x:Key="Reports.InventoryCostValue">قيمة تكلفة المخزون</sys:String>
+    <sys:String x:Key="Reports.PotentialRetailValue">قيمة البيع بالتجزئة المحتملة</sys:String>
+    <sys:String x:Key="Reports.StockLevelReport">تقرير مستوى المخزون الحالي</sys:String>
+
+    <!-- Common Buttons -->
+    <sys:String x:Key="Button.Save">حفظ</sys:String>
+    <sys:String x:Key="Button.SaveProduct">حفظ المنتج</sys:String>
+    <sys:String x:Key="Button.SaveCategory">حفظ الفئة</sys:String>
+    <sys:String x:Key="Button.SaveSupplier">حفظ المورد</sys:String>
+    <sys:String x:Key="Button.NewClear">جديد / مسح</sys:String>
+    <sys:String x:Key="Button.Deactivate">تعطيل</sys:String>
+    <sys:String x:Key="Button.Search">بحث</sys:String>
+    <sys:String x:Key="Button.Refresh">تحديث</sys:String>
+    <sys:String x:Key="Button.RefreshReport">تحديث التقرير</sys:String>
+    <sys:String x:Key="Button.RecordMovement">تسجيل الحركة</sys:String>
+
+</ResourceDictionary>

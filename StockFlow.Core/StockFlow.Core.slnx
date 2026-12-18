@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/The Application Core/">
+    <Project Path="StockFlow.Core.csproj" />
+  </Folder>
+  <Folder Name="/The Application Infrastructure/">
+    <Project Path="../StockFlow.Infrastructure/StockFlow.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/The Application Interface/">
+    <Project Path="../StockFlow.WPF/StockFlow.WPF.csproj" />
+  </Folder>
+  <Folder Name="/The GitHub Files/">
+    <File Path=".gitignore" />
+    <File Path="LICENSE.txt" />
+    <File Path="README.md" />
+  </Folder>
+</Solution>

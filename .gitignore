@@ -1,0 +1,106 @@
+# Visual Studio / Visual Studio Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.DotSettings
+*.sln.DotSettings.user
+.idea/
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options
+.vs/
+
+# Project files
+*.csproj.user
+*.vbproj.user
+*.proj.user
+*.sln.user
+
+# NuGet
+.nuget/
+packages/
+*.nupkg
+*.snupkg
+*.ncrunchproject
+
+# Local user-specific files
+appsettings.local.json
+appsettings.Development.json
+*.pfx
+*.publishsettings
+
+# Database files
+*.mdf
+*.ldf
+*.ndf
+*.db
+*.sqlite
+*.sqlite3
+
+# User-specific files
+Thumbs.db
+.DS_Store
+
+# IDE Rider
+.idea/
+*.sln.iml
+riderModule.xml
+
+# ReSharper
+.resharper
+.resharper.user
+.resharper.xml
+
+# NCrunch
+.ncrunch*
+_NCrunch_*
+.*crunch*.local.xml
+
+# Publish output
+PublishProfiles/
+*.azurepubxml
+*.publishproj
+
+# Test Results
+TestResults/
+*.trx
+*.coverage
+
+# Misc
+*.log
+*.txt
+!README.txt
+!docs/screenshots/README.txt
+
+# OS specific
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node modules (if any)
+node_modules/
+npm-debug.log
+
+# Rider IDEs
+.idea/
+*.sln.iml
+
+# BenchmarkDotNet
+BenchmarkDotNet.Artifacts/
